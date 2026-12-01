@@ -7,9 +7,9 @@ var WEBHOOK = 'https://script.google.com/macros/s/AKfycbxpw8-x47yAOgE8pez3NU3hPd
 var CACHE_KEY = 'tab_v1';
 var STALE_MS = 5 * 60 * 1000;
 
-var ACCOUNTS = ['BDO', 'BPI', 'Cash', 'GCash', 'Grab Wallet', 'Maribank', 'Maya', 'Shopee Pay', 'UnionBank', 'UnionBank Credit'];
+var ACCOUNTS = ['BanKo', 'BDO', 'BPI', 'Cash', 'CIMB', 'GCash', 'Grab Wallet', 'Maribank', 'Maya', 'Shopee Pay', 'UnionBank', 'UnionBank Credit'];
 var ACCOUNT_GROUPS = [
-  { key: 'banks', label: 'Banks', kind: 'Bank', items: ['BDO', 'BPI', 'UnionBank', 'Maribank'] },
+  { key: 'banks', label: 'Banks', kind: 'Bank', items: ['BDO', 'BPI', 'BanKo', 'CIMB', 'UnionBank', 'Maribank'] },
   { key: 'wallets', label: 'Cash & wallets', kind: 'Wallet', items: ['Cash', 'GCash', 'Maya', 'Grab Wallet', 'Shopee Pay'] }
 ];
 var CREDIT_ACCOUNTS = ['UnionBank Credit'];
@@ -1039,7 +1039,7 @@ function nwRef(p) {
 /* ── Accounts ──────────────────────────────────────────── */
 
 var ACC_TONE = {
-  'UnionBank Credit': 'ub-gold', 'UnionBank': 'ub-play', 'BDO': 'bdo', 'BPI': 'bpi', 'Maribank': 'mari',
+  'UnionBank Credit': 'ub-gold', 'UnionBank': 'ub-play', 'BDO': 'bdo', 'BPI': 'bpi', 'BanKo': 'banko', 'CIMB': 'cimb', 'Maribank': 'mari',
   'GCash': 'gcash', 'Maya': 'maya', 'Shopee Pay': 'shopee', 'Grab Wallet': 'grab'
 };
 function accTone(name) { return ACC_TONE[name] || 'plain'; }

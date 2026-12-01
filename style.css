@@ -815,16 +815,18 @@ html[data-theme="playful"] .pair .t-display { font-size: 26px; line-height: 32px
 .acc-ub-play  { background: linear-gradient(125deg, #E4E5E6, #A3A5AB); }
 .acc-bdo      { background: linear-gradient(125deg, #139FD3, #09539E); }
 .acc-bpi      { background: linear-gradient(125deg, #D42838, #79111B); }
+.acc-banko    { background: linear-gradient(125deg, #FFC21F, #D98A00); }
+.acc-cimb     { background: linear-gradient(125deg, #EE3A40, #9E1218); }
 .acc-mari     { background: linear-gradient(125deg, #FF994B, #E96621); }
 .acc-gcash    { background: linear-gradient(125deg, #399AFE, #1452CF); }
 .acc-maya     { background: linear-gradient(125deg, #47D969, #087B59); }
 .acc-shopee   { background: linear-gradient(125deg, #FF9455, #EE4D2D); }
 .acc-grab     { background: linear-gradient(125deg, #45C987, #008F4F); }
-.acc-ub-gold, .acc-ub-play, .acc-mari, .acc-maya, .acc-shopee { color: #0a0a0a; border-color: transparent; }
-.acc-bdo, .acc-bpi, .acc-gcash, .acc-grab { color: #fff; border-color: transparent; }
+.acc-ub-gold, .acc-ub-play, .acc-banko, .acc-mari, .acc-maya, .acc-shopee { color: #0a0a0a; border-color: transparent; }
+.acc-bdo, .acc-bpi, .acc-cimb, .acc-gcash, .acc-grab { color: #fff; border-color: transparent; }
 .acc-plain { background: var(--elevated); color: var(--text); border-color: var(--border); }
 .acc-plain .ac-kind, .acc-plain .ac-lbl, .acc-plain .ac-foot { opacity: 1; color: var(--text-2); }
-.ck-acc-ub-gold { --k: #E3B545; } .ck-acc-ub-play { --k: #E4E5E6; } .ck-acc-bdo { --k: #139FD3; } .ck-acc-bpi { --k: #D42838; }
+.ck-acc-ub-gold { --k: #E3B545; } .ck-acc-ub-play { --k: #E4E5E6; } .ck-acc-bdo { --k: #139FD3; } .ck-acc-bpi { --k: #D42838; } .ck-acc-banko { --k: #FFC21F; } .ck-acc-cimb { --k: #EE3A40; }
 .ck-acc-mari { --k: #FF994B; } .ck-acc-gcash { --k: #399AFE; } .ck-acc-maya { --k: #47D969; } .ck-acc-shopee { --k: #FF9455; }
 .ck-acc-grab { --k: #45C987; } .ck-acc-plain { --k: var(--text-2); }
 

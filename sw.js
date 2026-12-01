@@ -1,6 +1,6 @@
 /* App-shell cache only. Financial data is never cached here: the sheet request
    goes straight to the network, and the app keeps its own dated copy. */
-var CACHE = 'tab-shell-v5';
+var CACHE = 'tab-shell-v6';
 var SHELL = ['./', 'index.html', 'style.css', 'scripts/app.js', 'manifest.webmanifest', 'Images/favicon.png', 'Images/app.png', 'Images/logo.png'];
 
 self.addEventListener('install', function(e) {
